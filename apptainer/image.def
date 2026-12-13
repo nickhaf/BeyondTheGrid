@@ -1,0 +1,38 @@
+Bootstrap: localimage
+From: apptainer/base.sif
+
+# See README.md for memory requirements and when to rebuild the images.
+%files
+    src                                  /opt/project/src
+    slurm/julia_scripts                  /opt/project/slurm/julia_scripts
+    apptainer/build_sysimage.jl          /build_sysimage.jl
+    apptainer/precompile_exec.jl         /precompile_exec.jl
+
+%post
+    export JULIA_DEPOT_PATH=/opt/julia_depot
+
+    julia --project=/opt/project \
+          --history-file=no \
+          -O2 \
+          /build_sysimage.jl
+
+    # Smoke-test runtime activation and imports.
+    printf 'using SimulationStrategies, JLD2, KernelFunctions, Random\n@info "smoke test ok" Base.active_project() datadir()\n' > /opt/project/smoketest.jl
+    julia --sysimage /usr/local/share/julia/sys.so \
+          --project=/opt/project \
+          --history-file=no \
+          /opt/project/smoketest.jl
+
+    rm -f /build_sysimage.jl /precompile_exec.jl /opt/project/smoketest.jl
+
+%environment
+    export JULIA_PROJECT=/opt/project
+    export JULIA_DEPOT_PATH=/opt/julia_depot
+    export JULIA_COMPILED_MODULES=yes
+
+%runscript
+    exec "$@"
+
+%labels
+    julia       1.13.4
+    description PowerTExample + PowerANCOVAExample + SobolExample + CorrelationExample -- SimulationStrategies surrogate jobs, shared sysimage

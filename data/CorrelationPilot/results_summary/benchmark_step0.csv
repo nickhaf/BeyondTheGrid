@@ -1,0 +1,11 @@
+step,file,seconds,threads,peak_gb
+test set,test_data_budget_run_1.jld2,4298.469038694,8,0.9610404968261719
+test set,test_data_extended_noise_free_run_1.jld2,4910.506613492,8,0.9580268859863281
+test set,test_data_extended_noisy_run_1.jld2,4861.113357323,8,0.951934814453125
+test set,test_data_restricted_noise_free_run_1.jld2,4322.482911508,8,0.9658775329589844
+test set,test_data_restricted_noisy_run_1.jld2,4408.477055116,8,0.968231201171875
+Sobol reference,sobol_reference_budget.jld2,50384.618925428,32,1.91058349609375
+Sobol reference,sobol_reference_extended_noise_free.jld2,54740.378580285,32,1.9568901062011719
+Sobol reference,sobol_reference_extended_noisy.jld2,54546.84421344,32,1.9423408508300781
+Sobol reference,sobol_reference_restricted_noise_free.jld2,49486.044482767,32,1.8525962829589844
+Sobol reference,sobol_reference_restricted_noisy.jld2,50437.460595568,32,1.8685302734375
