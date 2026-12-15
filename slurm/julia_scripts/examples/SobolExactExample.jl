@@ -22,6 +22,6 @@ Example(;
     fit_configs,
     sobol=study.sobol,
     ## One GP per job, at the larger size with a CPU per optimizer start.
-    sbatch=m -> m == max_exact_size ? "--partition=long --cpus-per-task=3 --mem=32G --time=1-12:00:00" :
-                                      "--cpus-per-task=1 --mem=4G --time=00:30:00",
+    sbatch=m -> m == max_exact_size ? "--cpus-per-task=3 --mem=32G --time=23:30:00" :
+                                      "--cpus-per-task=1 --mem=2G --time=00:30:00",
 )

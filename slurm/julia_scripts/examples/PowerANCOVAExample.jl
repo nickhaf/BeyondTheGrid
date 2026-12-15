@@ -69,6 +69,6 @@ Example(;
     designs,
     y_factory=power_ancova,
     sobol=config -> SobolConfig(config),
-    sbatch=m -> m <= 5 ? "--mem=8G --time=02:00:00" : "--mem=20G --time=23:30:00",
+    sbatch=m -> m <= 5 ? "--mem=7G --time=02:00:00" : "--mem=20G --time=23:30:00",
     precision=PrecisionSettings(budget_m0=budget_base_n),
 )

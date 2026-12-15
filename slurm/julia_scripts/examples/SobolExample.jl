@@ -96,8 +96,8 @@ Example(;
     fit_configs,
     sobol=config -> SobolConfig(config),
     ## At the largest size, a CPU per optimizer start of the only GP.
-    sbatch=m -> m == max_training_size ? "--partition=long --cpus-per-task=3 --mem=30G --time=3-00:00:00" :
-                                         "--mem=12G --time=23:30:00",
+    sbatch=m -> m == max_training_size ? "--partition=long --cpus-per-task=3 --mem=16G --time=4-00:00:00" :
+                                         "--mem=8G --time=23:30:00",
     ## A shorter prefix would also match the homoscedastic fit.
     precision=PrecisionSettings(budget_m0=budget_base_n, surrogate="Matern52Kernel_sparse_het"),
 )

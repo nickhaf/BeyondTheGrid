@@ -104,7 +104,7 @@ Example(;
     designs,
     y_factory=correlation_mse,
     sobol=config -> SobolConfig(config),
-    sbatch=m -> m <= 6 ? "--mem=6G --time=01:00:00" : "--mem=12G --time=12:00:00",
+    sbatch=m -> m <= 6 ? "--mem=5G --time=01:00:00" : "--mem=9G --time=12:00:00",
     test_sets,
     precision=PrecisionSettings(budget_m0=budget_base_n),
 )
