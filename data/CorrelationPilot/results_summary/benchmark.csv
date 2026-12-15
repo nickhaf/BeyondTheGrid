@@ -435,11 +435,11 @@ kendall_vs_spearman_budget_4096,7,Matern32Kernel_het,4,0,8255.202913164,10.13121
 kendall_vs_spearman_budget_4096,7,Matern52Kernel_het,4,0,2599.987129032,19.041206709
 kendall_vs_spearman_budget_4096,7,neuralnet,4,0,23.950882784,1.314912061
 kendall_vs_spearman_budget_4096,7,xgboost,4,0,0.100168133,1.396191582
-kendall_vs_spearman_budget_4096,8,ExponentialKernel_het,3,0,6963.132787011,30.047094304
-kendall_vs_spearman_budget_4096,8,Matern32Kernel_het,3,0,6197.9877338,17.11753639
-kendall_vs_spearman_budget_4096,8,Matern52Kernel_het,3,0,5301.998987361,17.777520103
-kendall_vs_spearman_budget_4096,8,neuralnet,3,0,40.948276931,2.138286475
-kendall_vs_spearman_budget_4096,8,xgboost,3,0,0.07342905,2.174271861
+kendall_vs_spearman_budget_4096,8,ExponentialKernel_het,4,0,6963.132787011,30.047094304
+kendall_vs_spearman_budget_4096,8,Matern32Kernel_het,4,0,6197.9877338,17.11753639
+kendall_vs_spearman_budget_4096,8,Matern52Kernel_het,4,0,5301.998987361,17.777520103
+kendall_vs_spearman_budget_4096,8,neuralnet,4,0,40.948276931,2.138286475
+kendall_vs_spearman_budget_4096,8,xgboost,4,0,0.07342905,2.174271861
 kendall_vs_spearman_budget_81000,2,ExponentialKernel_het,4,0,1.953578292,2.469529582
 kendall_vs_spearman_budget_81000,2,Matern32Kernel_het,4,0,1.952902471,2.383695988
 kendall_vs_spearman_budget_81000,2,Matern52Kernel,4,0,1.946607216,2.39348606
