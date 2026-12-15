@@ -8,8 +8,9 @@ surrogate models (exact and sparse GPs, XGBoost, a neural net) fitted on them re
 true surface. The manuscript and the supplement with the preregistration are on the
 [project website](https://formal-methods-mpi.github.io/SimulationStrategies/).
 
-For a small worked example, step through [pipeline_walkthrough.jl](pipeline_walkthrough.jl)
-in a Julia session.
+The Julia package in this repository is called `SimulationStrategies`. 
+It is not registered, so start Julia in the repository root with `julia --project=.` and load it with `using SimulationStrategies`.
+For a small worked example, step through [pipeline_walkthrough.jl](pipeline_walkthrough.jl) in a Julia session.
 
 ## Setup and tests
 
