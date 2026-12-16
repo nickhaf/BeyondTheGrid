@@ -4,3 +4,8 @@ test set,test_data_extended_noise_free_run_1.jld2,35318.724628242,1,0.8218269348
 test set,test_data_extended_noisy_run_1.jld2,35020.048917031,1,0.8232879638671875
 test set,test_data_restricted_noise_free_run_1.jld2,31517.755785561,1,0.8239364624023438
 test set,test_data_restricted_noisy_run_1.jld2,31619.624869486,1,0.8233871459960938
+Sobol reference,sobol_reference_budget.jld2,50384.618925428,32,1.91058349609375
+Sobol reference,sobol_reference_extended_noise_free.jld2,54740.378580285,32,1.9568901062011719
+Sobol reference,sobol_reference_extended_noisy.jld2,54546.84421344,32,1.9423408508300781
+Sobol reference,sobol_reference_restricted_noise_free.jld2,49486.044482767,32,1.8525962829589844
+Sobol reference,sobol_reference_restricted_noisy.jld2,50437.460595568,32,1.8685302734375
